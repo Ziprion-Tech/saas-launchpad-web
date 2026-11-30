@@ -2,7 +2,7 @@
 
 Production build (static SPA bundle) of the Apex Building Planners website — architecture, approvals and construction in Bengaluru.
 
-**Live:** https://kushik12debnath-bit.github.io/saas-launchpad-web/
+**Live:** https://ziprion-tech.github.io/saas-launchpad-web/
 
 This repo holds only the built files. The source code lives in the private `saas-launchpad` repo; rebuild there and copy the `dist/` output here to update the site.
 
