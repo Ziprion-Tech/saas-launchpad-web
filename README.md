@@ -7,4 +7,4 @@ Production build (static SPA bundle) of the Apex Building Planners website — a
 This repo holds only the built files. The source code lives in the private `saas-launchpad` repo; rebuild there and copy the `dist/` output here to update the site.
 
 ---
-Built by Ziprion Tech, Kolkata.
+Built by Ziprion, Kolkata.
