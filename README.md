@@ -8,3 +8,10 @@ This repo holds only the built files. The source code lives in the private `saas
 
 ---
 Built by Ziprion, Kolkata.
+
+---
+
+## Credits
+
+**Developed by [Ziprion](https://ziprion.com)** — Kolkata, India  
+📩 support@ziprion.com · 🌐 [ziprion.com](https://ziprion.com)
